@@ -1,0 +1,54 @@
+{
+  "title": "Global Faecal Sludge Emptying Services Demand",
+  "description": "<p>Global faecal sludge emptying demand data for 175 countries and territories, based on 2017 population figures. Demand is quantified by the population served by one of four emptying methods (mechanized, non-mechanized, unemptiable, no facility). The demand is disaggregated into urban and rural proportions.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/fsmglobal/\">https://openwashdata.github.io/fsmglobal/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Greene, Nicola",
+      "orcid": "0000-0001-9480-4197"
+    },
+    {
+      "name": "Hennessy, Sarah",
+      "orcid": "0009-0000-4711-0766"
+    },
+    {
+      "name": "Rogers, Tate W.",
+      "orcid": "0009-0009-9006-5994"
+    },
+    {
+      "name": "Tsai, Jocelyn",
+      "orcid": "0000-0001-8777-0339"
+    },
+    {
+      "name": "de los Reyes III, Francis L.",
+      "orcid": "0000-0002-3593-0932"
+    },
+    {
+      "name": "Schöbitz, Lars",
+      "orcid": "0000-0003-2196-5015"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "faecal sludge management", "emptying services", "sanitation", "demand", "low- and middle-income countries", "global"],
+  "version": "0.0.1",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/fsmglobal",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/fsmglobal/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1016/j.jenvman.2021.112612",
+      "relation": "isDerivedFrom"
+    }
+  ]
+}

@@ -70,7 +70,22 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -82,6 +97,7 @@
     "name": "Global, 175 countries and territories in Africa, Asia, Latin America and the Caribbean, and Oceania"
   },
   "temporalCoverage": "2017-01-01/2017-12-31",
+  "isBasedOn": ["https://doi.org/10.1016/j.jenvman.2021.112612"],
   "variableMeasured": [
     {
       "@type": "PropertyValue",
@@ -134,13 +150,13 @@
       "@type": "DataDownload",
       "name": "fsmglobal.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fsmglobal/main/inst/extdata/fsmglobal.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fsmglobal/v0.0.1/inst/extdata/fsmglobal.csv"
     },
     {
       "@type": "DataDownload",
       "name": "fsmglobal.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fsmglobal/main/inst/extdata/fsmglobal.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/fsmglobal/v0.0.1/inst/extdata/fsmglobal.xlsx"
     }
   ]
 }

@@ -4,7 +4,8 @@
 # ------------------------------------------------
  
 cff-version: 1.2.0
-message: 'To cite package "fsmglobal" in publications use:'
+message: If you use this dataset, please cite both the data package and the original
+  article listed under references.
 type: dataset
 license: CC-BY-4.0
 title: 'fsmglobal: Global Faecal Sludge Emptying Services Demand'
@@ -64,4 +65,28 @@ keywords:
 - open-research-data
 - population-data
 - r
+references:
+- type: article
+  title: 'The role of emptying services in provision of safely managed sanitation:
+    A classification and quantification of the needs of LMICs'
+  authors:
+  - family-names: Greene
+    given-names: Nicola
+    orcid: https://orcid.org/0000-0001-9480-4197
+  - family-names: Hennessy
+    given-names: Sarah
+  - family-names: Rogers
+    given-names: Tate W.
+  - family-names: Tsai
+    given-names: Jocelyn
+    orcid: https://orcid.org/0000-0001-8777-0339
+  - family-names: Reyes III
+    given-names: Francis L.
+    name-particle: de los
+  journal: Journal of Environmental Management
+  year: '2021'
+  volume: '290'
+  issue: '2021'
+  doi: 10.1016/j.jenvman.2021.112612
+  start: '112612'
 
