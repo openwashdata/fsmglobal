@@ -36,3 +36,20 @@ Greene N, Hennessy S, Rogers T, Tsai J, de los Reyes III F, Schöbitz L
       keywords = {open data,washdata,faecal sludge management,emptying services,sanitation,demand,low- and middle-income countries,global,faecal,faecal-sludge-emptying,open-data,open-datasets,open-research-data,population-data,r},
       version = {0.0.1},
     }
+
+Greene N, Hennessy S, Rogers T, Tsai J, de los Reyes III F (2021). “The
+role of emptying services in provision of safely managed sanitation: A
+classification and quantification of the needs of LMICs.” *Journal of
+Environmental Management*, **290**(2021), 112612.
+[doi:10.1016/j.jenvman.2021.112612](https://doi.org/10.1016/j.jenvman.2021.112612).
+
+    @Article{greene_etall:2021,
+      title = {The role of emptying services in provision of safely managed sanitation: A classification and quantification of the needs of LMICs},
+      author = {Nicola Greene and Sarah Hennessy and Tate W. Rogers and Jocelyn Tsai and Francis L. {de los Reyes III}},
+      year = {2021},
+      journal = {Journal of Environmental Management},
+      volume = {290},
+      number = {2021},
+      pages = {112612},
+      doi = {10.1016/j.jenvman.2021.112612},
+    }
