@@ -989,7 +989,7 @@ citation("fsmglobal")
 #>     url = {https://github.com/openwashdata/fsmglobal},
 #>     abstract = {Global faecal sludge emptying demand data for 175 countries and territories, based on 2017 population figures. Demand is quantified by the population served by one of four emptying methods (mechanized, non-mechanized, unemptiable, no facility). The demand is disaggregated into urban and rural proportions.},
 #>     keywords = {open data,washdata,faecal sludge management,emptying services,sanitation,demand,low- and middle-income countries,global,faecal,faecal-sludge-emptying,open-data,open-datasets,open-research-data,population-data,r},
-#>     version = {0.0.1},
+#>     version = {0.0.2},
 #>   }
 ```
 
