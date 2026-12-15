@@ -9,7 +9,7 @@ message: If you use this dataset, please cite both the data package and the orig
 type: dataset
 license: CC-BY-4.0
 title: 'fsmglobal: Global Faecal Sludge Emptying Services Demand'
-version: 0.0.1
+version: 0.0.2
 doi: 10.5281/zenodo.8208292
 abstract: Global faecal sludge emptying demand data for 175 countries and territories,
   based on 2017 population figures. Demand is quantified by the population served
@@ -43,7 +43,7 @@ authors:
   orcid: https://orcid.org/0000-0003-2196-5015
 repository-code: https://github.com/openwashdata/fsmglobal
 url: https://github.com/openwashdata/fsmglobal
-date-released: '2023-04-26'
+date-released: '2026-12-15'
 contact:
 - family-names: Schöbitz
   given-names: Lars

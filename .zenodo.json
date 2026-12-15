@@ -30,7 +30,7 @@
   ],
   "license": "cc-by-4.0",
   "keywords": ["open data", "washdata", "faecal sludge management", "emptying services", "sanitation", "demand", "low- and middle-income countries", "global"],
-  "version": "0.0.1",
+  "version": "0.0.2",
   "communities": [
     {
       "identifier": "openwashdata"
